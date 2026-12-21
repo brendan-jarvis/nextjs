@@ -41,7 +41,7 @@
     "drizzle-kit": "^0.31.11",
     "drizzle-orm": "^0.45.3",
     "lucide-react": "^1.52.0",
-    "next": "16.4.1",
+    "next": "16.5.3",
     "next-auth": "5.0.0-beta.32",
     "next-contentlayer2": "^0.5.8",
     "postgres": "^3.4.9",
@@ -56,7 +56,7 @@
     "zod": "4.6.6"
   },
   "devDependencies": {
-    "@next/eslint-plugin-next": "16.4.1",
+    "@next/eslint-plugin-next": "16.5.3",
     "@tailwindcss/typography": "^0.5.20",
     "@types/eslint": "^9.6.1",
     "@types/node": "^26.6.4",
@@ -68,7 +68,7 @@
     "autoprefixer": "^10.6.1",
     "dotenv": "^18.0.6",
     "eslint": "^10.12.0",
-    "eslint-config-next": "16.4.1",
+    "eslint-config-next": "16.5.3",
     "npm-check-updates": "^23.1.0",
     "postcss": "^8.5.29",
     "rehype": "^13.0.2",
@@ -96,14 +96,32 @@
     "toml": "5.0.1",
     "uuid": "^11.1.1",
     "zod": "4.6.6",
+    "cross-spawn": "7.1.1",
+    "parse5": "8.1.1",
+    "semver": "7.8.6",
+    "@babel/core": {
+      "semver": "6.3.2"
+    },
+    "@babel/helper-compilation-targets": {
+      "semver": "6.3.2"
+    },
+    "eslint-plugin-import": {
+      "semver": "6.3.2"
+    },
+    "eslint-plugin-react": {
+      "semver": "6.3.2"
+    },
+    "node-exports-info": {
+      "semver": "6.3.2"
+    },
     "eslint": {
-      "minimatch": "11.0.1"
+      "minimatch": "11.0.10"
     },
     "@eslint/config-array": {
-      "minimatch": "11.0.1"
+      "minimatch": "11.0.10"
     },
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "11.0.1"
+      "minimatch": "11.0.10"
     }
   }
 }
